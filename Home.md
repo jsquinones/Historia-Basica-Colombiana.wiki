@@ -76,7 +76,7 @@ Welcome to the Historia-Basica-Colombiana wiki!
         </section>
         <section id="contacto">
             <h2>Contacto</h2>
-            <p>Para más información o para contribuir con tus propios artículos sobre la historia de Colombia, no dudes en contactarnos. Puedes enviarnos un correo a <a href="mailto:contacto@historiacolombia.com">contacto@historiacolombia.com</a>.</p>
+            <p>Para más información o para contribuir con tus propios artículos sobre la historia de Colombia, no dudes en contactarnos. Puedes enviarnos un correo a <a href="mailto:contacto>jquinonezmurillo6@gmail.com">jquinonezmurillo6@gmail.com</a>.</p>
         </section>
     </div>
     <footer>
