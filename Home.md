@@ -80,7 +80,7 @@ Welcome to the Historia-Basica-Colombiana wiki!
         </section>
     </div>
     <footer>
-        <p>&copy; 2024 Blog sobre la Historia de Colombia</p>
+        <p>&copy; 2024 githubpages</p>
     </footer>
 </body>
 </html>
