@@ -80,7 +80,7 @@ Welcome to the Historia-Basica-Colombiana wiki!
         </section>
     </div>
     <footer>
-        <p>&copy; 2024 githubpages</p>
+        <p>&copy; 2024 github pages</p>
     </footer>
 </body>
 </html>
